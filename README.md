@@ -8,12 +8,19 @@ open-source programs and libraries; this repository is the place where their
 
 ## Source code
 
-Download the archive from the **[Releases](../../releases/latest)** page:
+The archive is stored in the [`sources/`](sources) folder, split into 4 parts
+(GitHub limits single files to 100 MB). Download all parts and join them:
 
-`Sekat-open-source-sources.tar.gz` – the original, unmodified upstream source
-archives of every bundled component.
+```sh
+cat Sekat-open-source-sources.tar.gz.part* > Sekat-open-source-sources.tar.gz
+shasum -a 256 Sekat-open-source-sources.tar.gz
+tar xzf Sekat-open-source-sources.tar.gz
+```
 
-SHA-256: `0c07cdd666888b1a8e96e96021e32b9713647f313a894600986c98972ce13f41`
+It contains the original, unmodified upstream source archives of every bundled
+component.
+
+SHA-256 of the joined file: `0c07cdd666888b1a8e96e96021e32b9713647f313a894600986c98972ce13f41`
 
 Main components inside (see the archive for the full list):
 
