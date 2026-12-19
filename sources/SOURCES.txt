@@ -1,0 +1,33 @@
+qemu 11.2.0 | GPL-2.0-only | https://download.qemu.org/qemu-11.2.0.tar.xz | sha256 baae6eac4a6dbeffaff194e23f0fe7f72514480071bb2d0f0e9b70c3b4aaded5
+swtpm 0.10.2 | BSD-3-Clause | https://github.com/stefanberger/swtpm/archive/refs/tags/v0.10.2.tar.gz | sha256 f61cf6f1e9bbcb4cefb30b70cafaf1c4df54c6961e65cfa63830e8ad0e220134
+capstone 5.0.9 | BSD-3-Clause | https://github.com/capstone-engine/capstone/archive/refs/tags/5.0.9.tar.gz | sha256 0619da31af08152600af95c481527ef6d756c0a8404fca7544a4fdf6dfc2c0f9
+dtc 1.8.1 | GPL-2.0-or-later OR BSD-2-Clause | https://mirrors.edge.kernel.org/pub/software/utils/dtc/dtc-1.8.1.tar.xz | sha256 23526015a6f1550e0541a53fe7acea1b5a11e3697cdf3a3bdc076abc38f6045d
+glib 2.90.2 | LGPL-2.1-or-later | https://download.gnome.org/sources/glib/2.90/glib-2.90.2.tar.xz | sha256 edf473b4f5ee70a31d2410622ee605dc4a2c8c46dbc0ec53c9abbaf3960232fd
+gnutls 3.8.14 | LGPL-2.1-or-later AND GPL-3.0-only | https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.14.tar.xz | sha256 7e2d258071f5db9620aa7ff34259331d004f7beafa3eb18560cfaf60acfbf02a
+jpeg-turbo 3.2.2 | IJG AND Zlib AND BSD-3-Clause | https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.2/libjpeg-turbo-3.2.2.tar.gz | sha256 6d47c2b56790451c118a7a5d6a905c7a0f0ca51ba7adeaf5321f576d95ed385a
+libpng 1.6.59 | libpng-2.0 | https://downloads.sourceforge.net/project/libpng/libpng16/1.6.59/libpng-1.6.59.tar.xz | sha256 d80dd2a38a37f803cb9b6ac7b14bd6e74ddc3b654780a8380bdf93523fdb4389
+libslirp 4.9.8 | BSD-3-Clause | https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.8/libslirp-v4.9.8.tar.gz | sha256 8e6419aba575d9b35a188ae3c1f2c4ba5140469100823561122bd890e5b94bae
+libssh 0.12.2 | LGPL-2.1-or-later | https://www.libssh.org/files/0.12/libssh-0.12.2.tar.xz | sha256 49560f677d96e3706a904ac2de1116e25f3680937d51e5c92198fcba4a1c1e9f
+libusb 1.0.30 | LGPL-2.1-or-later | https://github.com/libusb/libusb/releases/download/v1.0.30/libusb-1.0.30.tar.bz2 | sha256 fea36f34f9156400209595e300840767ab1a385ede1dc7ee893015aea9c6dbaf
+lzo 2.10 | GPL-2.0-or-later | https://www.oberhumer.com/opensource/lzo/download/lzo-2.10.tar.gz | sha256 c0f892943208266f9b6543b3ae308fab6284c5c90e627931446fb49b4221a072
+ncurses 6.6 | X11-distribute-modifications-variant | https://invisible-mirror.net/archives/ncurses/ncurses-6.6.tar.gz | sha256 355b4cbbed880b0381a04c46617b7656e362585d52e9cf84a67e2009b749ff11
+pixman 0.46.4 | MIT | https://cairographics.org/releases/pixman-0.46.4.tar.gz | sha256 d09c44ebc3bd5bee7021c79f922fe8fb2fb57f7320f55e97ff9914d2346a591c
+snappy 1.3.1 | BSD-3-Clause | https://github.com/google/snappy/archive/refs/tags/1.3.1.tar.gz | sha256 893f708a0bf4b5529d555ffcee390e940e932fcf90261f682604475a76cd0247
+vde 2.3.3 | GPL-2.0-or-later AND LGPL-2.1-or-later | https://github.com/virtualsquare/vde-2/archive/refs/tags/v2.3.3.tar.gz | sha256 a7d2cc4c3d0c0ffe6aff7eb0029212f2b098313029126dcd12dc542723972379
+zstd 1.6.0 | (BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT | https://github.com/meta/zstd/archive/refs/tags/v1.6.0.tar.gz | sha256 289bb207935e5b4f241239f9832e665fa6b9636c3f87f479e125371e13842b8e
+gmp 6.3.0 | LGPL-3.0-or-later OR GPL-2.0-or-later | https://ftpmirror.gnu.org/gmp/gmp-6.3.0.tar.xz | sha256 a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898
+json-glib 1.10.8 | LGPL-2.1-or-later | https://download.gnome.org/sources/json-glib/1.10/json-glib-1.10.8.tar.xz | sha256 55c5c141a564245b8f8fbe7698663c87a45a7333c2a2c56f06f811ab73b212dd
+libtasn1 4.21.0 | LGPL-2.1-or-later | https://ftpmirror.gnu.org/libtasn1/libtasn1-4.21.0.tar.gz | sha256 1d8a444a223cc5464240777346e125de51d8e6abf0b8bac742ac84609167dc87
+libtpms 0.10.3 | BSD-2-Clause | https://github.com/stefanberger/libtpms/archive/refs/tags/v0.10.3.tar.gz | sha256 624b1bb12f0c491c1bcad7ea5255997a3b2620a05daae3d6ad0f803891cb4723
+openssl@4 4.1.1 | Apache-2.0 | https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz | sha256 cb6a1080edd2f71fd0cf785d57df479fe67998aa166151f407cb50e50db8fc62
+gettext 1.0 | GPL-3.0-or-later AND LGPL-2.1-or-later | https://ftpmirror.gnu.org/gettext/gettext-1.0.tar.gz | sha256 85d99b79c981a404874c02e0342176cf75c7698e2b51fe41031cf6526d974f1a
+libyaml 0.2.7 | MIT | https://github.com/yaml/libyaml/archive/refs/tags/0.2.7.tar.gz | sha256 7f76964485c67dc4e1537fdfd4ad5c8772bcef501c5451b617e43f831034994e
+pcre2 10.49 | BSD-3-Clause | https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.49/pcre2-10.49.tar.bz2 | sha256 53c156e1ba416a20da8e65395daa132da0d80e76910424caca3fcdae7831d384
+ca-certificates 2026-12-03 | MPL-2.0 | https://curl.se/ca/cacert-2026-12-03.pem | sha256 e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12
+libidn2 2.3.8 | (GPL-2.0-or-later OR LGPL-3.0-or-later) AND (Unicode-TOU AND Unicode-DFS-2016) AND GPL-3.0-or-later AND LGPL-2.1-or-later AND FSFAP-no-warranty-disclaimer | https://ftpmirror.gnu.org/libidn/libidn2-2.3.8.tar.gz | sha256 f557911bf6171621e1f72ff35f5b1825bb35b52ed45325dcdee931e5d3c0787a
+libunistring 1.5 | GPL-2.0-or-later OR LGPL-3.0-or-later | https://ftpmirror.gnu.org/libunistring/libunistring-1.5.tar.gz | sha256 5b0ecd46cbf225375f20ab4056197e66a7ac590e2684c069af407ae3383c9d81
+nettle 4.0 | GPL-2.0-or-later OR LGPL-3.0-or-later | https://ftpmirror.gnu.org/nettle/nettle-4.0.tar.gz | sha256 3addbc00da01846b232fb3bc453538ea5468da43033f21bb345cb1e9073f5094
+p11-kit 0.26.6 | BSD-3-Clause | https://github.com/p11-glue/p11-kit/releases/download/0.26.6/p11-kit-0.26.6.tar.xz | sha256 5fda95dc89964af32dbd8e01b139c166717cf96c4fee3d601bcd60bdb23d23c6
+lz4 1.11.1 | BSD-2-Clause | https://github.com/lz4/lz4/archive/refs/tags/v1.11.1.tar.gz | sha256 683fed08a844ad012196381e40badf80c0bbe4962959761416d41c9e67d77ec7
+xz 5.8.5 | 0BSD AND GPL-2.0-or-later | https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.gz | sha256 7393bd41ebac79c9817547f27b599a55db5574978f5902453f5a9e6665fec789
+json-c 0.19 | MIT | https://s3.amazonaws.com/json-c_releases/releases/json-c-0.19.tar.gz | sha256 37ad0249902e301bd9052bf712e511fcc6acff4ecaad4b5900aad9ce564e26de
