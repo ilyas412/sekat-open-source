@@ -26,12 +26,24 @@ Main components inside (see the archive for the full list):
 
 | Component | Licence |
 |---|---|
-| QEMU 11.1.4 | GPL-2.0-only |
+| QEMU 11.1.4 (first archive) and 11.2.0 (see below) | GPL-2.0-only |
 | swtpm / libtpms | BSD-3-Clause |
 | GLib, GnuTLS, nettle, gmp, libslirp, libusb, ... | LGPL-2.1+ / LGPL-3.0+ / MIT / BSD |
 
 Sekat runs QEMU as a separate process; it is not linked into the Sekat
 application. None of the bundled components were modified.
+
+## QEMU 11.2.0
+
+Newer builds of Sekat bundle QEMU 11.2.0. Its source is in
+[`sources/qemu-11.2.0/`](sources/qemu-11.2.0): `qemu-11.2.0-source.tar.gz`, an export of the upstream
+git tag `v11.2.0` from <https://github.com/qemu/qemu> (unmodified).
+
+SHA-256: `f325994d38cb681c502cab7029d3a9223bf4e1a9c68734adea317ee7e3c19c67`
+
+Note: the libraries bundled next to QEMU in these newer test builds (GLib, GnuTLS, ...) are Homebrew's current
+builds, whose versions can differ from the ones in the first archive above. The source archive will be brought
+up to date for every bundled version before Sekat is distributed to anyone.
 
 ## Licence texts
 
